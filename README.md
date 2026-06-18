@@ -1,0 +1,1 @@
+# HCL-OAuth-Server\n\n## Overview\nEnterprise-grade oauth server implementation in HCL.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/HCL-OAuth-Server.git\ncd HCL-OAuth-Server\n# Build instructions depend on the language\n```\n

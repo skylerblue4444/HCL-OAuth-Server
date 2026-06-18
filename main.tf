@@ -1,0 +1,1 @@
+# Infrastructure for HCL-OAuth-Server\n\nresource "aws_vpc" "main" {\n  cidr_block = "10.0.0.0/16"\n  tags = {\n    Name = "HCL-OAuth-Server-vpc"\n  }\n}\n
